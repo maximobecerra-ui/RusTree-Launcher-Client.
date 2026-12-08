@@ -1,0 +1,16 @@
+[workspace]
+members = ["rustree-launcher", "rustree-client", "rustree-shared"]
+default-members = ["rustree-launcher", "rustree-client"]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "MIT"
+version = "0.1.0"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+eframe = { version = "0.38.0", default-features = false, features = ["default_fonts", "glow"] }
+image = { version = "0.25", default-features = false, features = ["png"] }
+rustree-shared = { path = "rustree-shared" }
