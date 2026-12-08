@@ -1,0 +1,10 @@
+[package]
+name = "rustree-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+crust_core = "1.0.3"
+tokio = { version = "1", features = ["rt-multi-thread", "macros"] }
+rustree-shared.workspace = true

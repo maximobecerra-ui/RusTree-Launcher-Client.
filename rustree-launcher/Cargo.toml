@@ -1,0 +1,10 @@
+[package]
+name = "rustree-launcher"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+eframe.workspace = true
+image.workspace = true
+rustree-shared.workspace = true
